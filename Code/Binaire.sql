@@ -1,0 +1,42 @@
+
+SELECT Newid()
+-- Unité de stockage des infos : bit 0 ou 1 => 2 possibilités
+-- 2 bits => 4 possibilités
+-- 00
+-- 01
+-- 10
+-- 11
+-- 3 bits => 8 possibilités
+-- 000
+-- 001
+-- 010
+-- 011
+-- 100
+-- 101
+-- 110
+-- 111
+-- 4 bits => 16  possibilités
+-- 0000
+-- 0001
+-- 0010
+-- 0011
+-- 0100
+-- 0101
+-- 0110
+-- 0111
+-- 1000
+-- 1001
+-- 1010
+-- 1011
+-- 1100
+-- 1101
+-- 1110
+-- 1111
+-- 5 bits => 32  possibilités
+-- 6 bits => 64  possibilités
+-- 7 bits => 128  possibilités
+-- 8 bits => 256  possibilités=> octets 2^8 possibilités => 0-255
+-- INT 32 bits => 2 ^ 32 =
+-- 00101010 -
+-- 10101010 +88
+
